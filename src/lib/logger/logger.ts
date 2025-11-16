@@ -10,7 +10,7 @@ interface LogEntry {
   context?: LogContext;
 }
 
-class Logger {
+export class Logger {
   private readonly service = 'onboarding-service';
   private readonly isDevelopment = process.env.NODE_ENV === 'development';
 

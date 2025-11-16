@@ -1,6 +1,6 @@
 import { logger } from '@/lib/logger/logger';
 
-enum CircuitState {
+export enum CircuitState {
   CLOSED = 'CLOSED',
   OPEN = 'OPEN',
   HALF_OPEN = 'HALF_OPEN',
